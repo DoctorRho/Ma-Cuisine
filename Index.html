@@ -370,7 +370,7 @@
     vanille:        { name: "Vanille",        icon: "images/vanille.png",       fallback: "🌼" },
     amande:         { name: "Amande",         icon: "images/amande-effilee.png", fallback: "🌰" },
     fraise:         { name: "Fraise",         icon: "🍓" },
-    croquette:      { name: "Croquettes",     icon: "🥣" },
+    croquette:      { name: "Croquettes",     icon: "images/croquette.png", fallback: "🥣" },
     os:             { name: "Os",             icon: "🦴" }
   };
 
@@ -420,8 +420,8 @@
         { label: "1. Le gâteau", voice: "Étape 1 : réalise le gâteau", container: "bol", ingredients: ["oeuf", "farine", "beurre", "sucre"] },
         { label: "2. La garniture", voice: "Étape 2 : garnis le gâteau", container: "gateau", ingredients: ["fraise", "creme"] }
       ] },
-    { id: "croquette", client: "chien", name: "Croquettes", icon: "🥣",
-      hintIcon: "🥣", hintPhrase: "des croquettes",
+    { id: "croquette", client: "chien", name: "Croquettes", icon: "images/croquette.png", fallback: "🥣",
+      hintIcon: "images/croquette.png", fallback: "🥣", hintPhrase: "des croquettes",
       steps: [
         { label: "La gamelle", voice: "Mets les croquettes dans la gamelle", container: "gamelle",
           ingredients: ["croquette"], intruders: ["os", "viande", "poisson", "fromage"] }
